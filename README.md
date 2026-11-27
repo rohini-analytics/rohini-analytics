@@ -1,16 +1,92 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Rohini</h1>
 
-<!--
-**rohini-analytics/rohini-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Business Analyst | SQL | Python | Excel | Power BI | Tableau</h3>
 
-Here are some ideas to get you started:
+<p align="center"><i>Turning raw data into clear business insights</i></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+I'm a Business & Data Analytics enthusiast who turns raw data into clear insights through SQL, Python, Excel, Power BI and Tableau. With a B.Com in Finance and Accounting and nearly 3 years of combined experience, including a 6-month internship at AI Variant and 2.3 years in data-driven customer operations, I enjoy cleaning data, spotting patterns and building dashboards that make decisions easier.
+
+**Currently seeking opportunities in Business Analytics and Data Analytics.**
+
+---
+
+## 🎓 Education
+
+- **B.Com – Finance and Accounting**
+- **Business Analytics** – Professional Course (Completed)
+
+---
+
+## 📜 Certifications
+
+- **NASSCOM Certificate**
+- **IIT Jammu Certificate**
+
+---
+
+## 🛠️ Technical Skills
+
+- **Data Analysis:** SQL, Python, Advanced Excel
+- **Data Visualization:** Power BI, Tableau
+- **Python Libraries:** Pandas, NumPy, Matplotlib
+- **Database:** MySQL
+
+---
+
+## 💼 Professional Experience
+
+- **Business Analyst Intern** – AI Variant | 6 months
+- **Inbound Sales Representative – Data** – Accenture | 2024 – 2026
+- **Customer Support Associate – Data** – Concentrix | 2023 – 2024
+
+---
+
+## 📊 Featured Projects
+
+### 1. Insurance Policy Analytics
+**Tools:** Excel | SQL | Python | Power BI | Tableau
+
+- Data cleaning and exploratory data analysis
+- Customer demographic analysis (age group and gender)
+- Policy performance by status and type
+- Active, lapsed and terminated policy analysis
+- Premium and coverage amount analysis
+- Year-over-year premium growth using CTEs and window functions
+- Interactive dashboards and KPI reporting
+
+**Project Repository:** [Insurance Analytics Project](https://github.com/rohini-analytics/Insurance-Analytics-Project)
+
+---
+
+### 2. E-Commerce Analytics
+**Tools:** Excel | SQL | Python | Power BI | Tableau
+
+- Weekday vs weekend order analysis
+- Payment type analysis and 5-star review orders
+- Delivery and shipping time analysis by category and review score
+- Top 10 product categories by sales
+- Average order value by customer state and orders by seller state
+- Monthly order trends and total revenue
+- Interactive dashboards and KPI reporting
+
+**Project Repository:** [E-Commerce Analytics Project](https://github.com/rohini-analytics/Ecommerce-Analytics-Project)
+
+---
+
+## 🎯 Areas of Interest
+
+- Business Analytics
+- Data Analytics
+- Data Visualization
+- Data-driven Decision Making
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [rohini-analytics](https://github.com/rohini-analytics)
+- **Email:** [rohininr2000@gmail.com]
