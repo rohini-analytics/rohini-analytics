@@ -75,6 +75,14 @@ I'm a Business & Data Analytics enthusiast who turns raw data into clear insight
 
 **Project Repository:** [E-Commerce Analytics Project](https://github.com/rohini-analytics/Ecommerce-Analytics-Project)
 
+### 3. Insurance Policy Data Analysis (Python)
+**Tools:** Python | Pandas | NumPy | Matplotlib
+
+- Data quality checks, cleaning and joining of five tables
+- KPI calculation and year-over-year premium growth analysis
+- Claims, payment and renewal analysis with charts
+
+**Project Repository:** [Insurance Python Analysis](https://github.com/rohini-analytics/Insurance-Python-Analysis)
 ---
 
 ## 🎯 Areas of Interest
