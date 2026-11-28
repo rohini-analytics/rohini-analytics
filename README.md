@@ -8,7 +8,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a Business & Data Analytics enthusiast who turns raw data into clear insights through SQL, Python, Excel, Power BI and Tableau. With a B.Com in Finance and Accounting and nearly 3 years of combined experience, including a 6-month internship at AI Variant and 2.3 years in data-driven customer operations, I enjoy cleaning data, spotting patterns and building dashboards that make decisions easier.
+I'm a Business & Data Analytics enthusiast who turns raw data into clear insights through SQL, Python, Excel, Power BI and Tableau. With a B.Com in Finance and Accounting and nearly 3 years of experience in data-driven roles, including a 6-month Business Analyst internship at AI Variant and 2.3 years working with data in customer operations, I enjoy cleaning data, spotting patterns and building dashboards that make decisions easier.
 
 **Currently seeking opportunities in Business Analytics and Data Analytics.**
 
