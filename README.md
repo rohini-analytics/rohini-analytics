@@ -21,10 +21,11 @@ I'm a Business  Analyst who turns raw data into clear insights through SQL, Pyth
 
 ---
 
-## 📜 Certifications
-
-- **NASSCOM Certificate**
-- **IIT Jammu Certificate**
+### 🏆 Certifications
+* **IIT Jammu** – Certificate Program in Business Analyst
+* **NASSCOM** – Certificate Program in Business Analyst *(Gold Category)*
+* **Business Analyst Programme** – Certificate of Excellence
+*
 
 ---
 
