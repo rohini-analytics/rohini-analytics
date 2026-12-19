@@ -91,10 +91,14 @@ I'm a Business  Analyst who turns raw data into clear insights through SQL, Pyth
 
 ## 🎯 Areas of Interest
 
-- Business Analytics
-- Data Analytics
-- Data Visualization
-- Data-driven Decision Making
+## 🎯 Areas of Interest
+
+- Business & Data Analytics
+- Business Intelligence & Interactive Dashboarding (Power BI & Tableau)
+- Data Cleaning, Exploratory Data Analysis (EDA) & Statistical Insights
+- KPI Tracking, MIS Reporting & Data-Driven Decision Making
+- Customer, Sales & Operations Analytics
+- HR Analytics
 
 ---
 
