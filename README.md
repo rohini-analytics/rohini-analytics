@@ -22,10 +22,12 @@ I'm a Business  Analyst who turns raw data into clear insights through SQL, Pyth
 ---
 
 ### 🏆 Certifications
-* **IIT Jammu** – Certificate Program in Business Analyst
-* **NASSCOM** – Certificate Program in Business Analyst *(Gold Category)*
-* **Business Analyst Programme** – Certificate of Excellence*
-**HR Analytics Course** – Great Learning | Completed December 18, 2026 | [Verify certificate](https://www.mygreatlearning.com/certificate/IXTILXHP)
+## 📜 Certifications
+
+- **IIT Jammu** – Certificate Program in Business Analyst
+- **NASSCOM** – Certificate Program in Business Analyst *(Gold Category)*
+- **Business Analyst Programme** – Certificate of Excellence
+- **HR Analytics Course** – Great Learning | Completed December 18, 2026 | [Verify certificate](https://www.mygreatlearning.com/certificate/IXTILXHP)
 
 
 ---
