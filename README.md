@@ -17,11 +17,11 @@ I'm a Business  Analyst who turns raw data into clear insights through SQL, Pyth
 ## 🎓 Education
 
 - **B.Com – Finance and Accounting**
-- **Business Analytics** – Professional Course (Completed)
+- **Business Analytics** – Professional Course (Completed August 14th , 2026)
+- **HR Analytics Course** – Great Learning (Completed December 18, 2026)
 
 ---
 
-### 🏆 Certifications
 ## 📜 Certifications
 
 - **IIT Jammu** – Certificate Program in Business Analyst
